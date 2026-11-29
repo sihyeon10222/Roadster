@@ -1,0 +1,7 @@
+.DS_Store
+*.blend1
+__pycache__/
+# third-party downloaded reference model (not ours to redistribute, 267MB)
+Roadster draft STL/
+# slicer intermediates
+print/work/
